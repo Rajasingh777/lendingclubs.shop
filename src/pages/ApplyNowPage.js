@@ -1131,13 +1131,12 @@ export default function LoanApplicationForm() {
               />
               <span className="text-gray-700">
                 I agree to the{" "}
-                <a
-                  href="#"
+                <button
+                  type="button"
                   className="text-blue-600 underline hover:text-blue-800"
-                  onClick={(e) => e.preventDefault()}
                 >
                   terms & privacy policy
-                </a>{" "}
+                </button>{" "}
                 *
               </span>
             </label>
